@@ -1,8 +1,4 @@
-<<<<<<< HEAD
-public class LoginForm {
-    
-}
-=======
+
 import javax.swing.*;
 import java.awt.*;
 import java.sql.SQLException;
@@ -59,4 +55,4 @@ public class LoginForm extends JFrame {
         }
     }
 }
->>>>>>> bc2f9470bea2cb2b5297769af9b100d2e37e3d5e
+
