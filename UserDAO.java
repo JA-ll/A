@@ -1,7 +1,7 @@
 import java.sql.*;
 
 public class UserDAO {
-    public UserDAO login(String username, String password) throws SQLException {
+    public User login(String username, String password) throws SQLException {
         String sql = "SELECT id, username, full_name, role FROM users " +
                      "WHERE username = ? AND password = SHA2(?, 256)";
         try (Connection conn = DBConnection.getConnection();
