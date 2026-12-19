@@ -7,7 +7,7 @@ public class CustomerPanel extends JPanel implements Refreshable {
     private final CustomerDAO dao = new CustomerDAO();
     private final DefaultTableModel model = Ui.model("ID", "Customer Code", "Full Name", "Contact No.");
     private final JTable table = new JTable(model);
-    private final JTextField txtCode = new JTextField(18, txtName = new JTextField(18)),
+    private final JTextField txtCode = new JTextField(18), txtName = new JTextField(18),
                              txtContact = new JTextField(19);
     private int selectedId = -1;
 
